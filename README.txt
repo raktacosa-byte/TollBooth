@@ -1,0 +1,5 @@
+TOLL BOOTH — Paying to Exist
+Public clean-start edition, based on v0.3.4.
+No dependencies or build step. Upload the contents of this folder to a static HTTPS host such as GitHub Pages. Do not upload personal JSON backups or older personalized builds.
+On first launch, configure Settings or restore a trusted private JSON backup. No bills, income, hours or personal payroll amounts are preloaded. Payroll assumes a two-week cycle, overtime above 40 worked hours per week at 1.5x, and regular-rate paid leave. Guaranteed weekly paid hours are configurable. Older backups without this field retain the prior 40-hour guarantee. Confirm employer rules before relying on estimates.
+Data is stored in localStorage on the current browser origin; no sync or bank integration. Backups are unencrypted JSON: keep them private. Import replaces local records. Only import trusted backups. Offline caching requires a successful initial online load. Recurring defaults apply to newly opened months; add bills to the current month separately if needed. Browser/device testing remains necessary.
